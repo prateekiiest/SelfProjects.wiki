@@ -18,7 +18,7 @@ It is ironic that, despite his many achievements Fibonacci is remembered today m
 
 -------------------------------------------------------------------------------------------------------------
 
-                                        1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89
+                           1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89
 --------------------------------------------------------------------------------------------------------------
 
 For instance, lilies have 3 petals, buttercups 5,  marigolds 13, asters 21, while most daisies have 34,55 or 89 petals.
